@@ -1,0 +1,91 @@
+========== THE LAST TRAIN - GAME SUMMARY ==========
+Result: VICTORY - everyone escaped on the last train
+Final score: 520 / 520
+Energy left: 10
+Time left: 19
+Final room: F5-R2
+Total actions: 65
+
+Objectives:
+[X] Master Key collected (+10)
+[X] Clue digit 4 found (+10)
+[X] Clue digit 2 found (+10)
+[X] Clue digit 7 found (+10)
+[X] Cabinet unlocked (+30)
+[X] Train Key acquired (+10)
+[X] Passenger rescued (+100)
+[X] Cat secured (+100)
+[X] Fuse installed (+20)
+[X] Lift Pass collected (+20)
+[X] Train boarded (+100)
+[X] Full mission bonus (+100)
+
+Inventory at the end: [Master Key] [Lift Pass] [Train Key]
+
+Session audit (step, action, room, energy, time):
+0. Start -> F1-R2  E=100  T=100
+1. Pick up -> F1-R2  E=99  T=99
+2. Lift -> F2-R2  E=95  T=96
+3. Move (door/stairs) -> F2-R1  E=93  T=95
+4. Move (door/stairs) -> F3-R1  E=91  T=94
+5. Move (door/stairs) -> F3-R2  E=89  T=93
+6. Inspect -> F3-R2  E=88  T=92
+7. Pick up -> F3-R2  E=87  T=91
+8. Window -> F3-R3  E=84  T=89
+9. Move (door/stairs) -> F3-R4  E=82  T=88
+10. Use item -> F3-R4  E=81  T=87
+11. Pick up -> F3-R4  E=80  T=86
+12. Move (door/stairs) -> F3-R3  E=78  T=85
+13. Window -> F3-R2  E=75  T=83
+14. Move (door/stairs) -> F3-R1  E=73  T=82
+15. Move (door/stairs) -> F2-R1  E=71  T=81
+16. Move (door/stairs) -> F2-R2  E=69  T=80
+17. Lift -> F1-R3  E=65  T=77
+18. Move (door/stairs) -> F1-R4  E=63  T=76
+19. Pick up -> F1-R4  E=87  T=75
+20. Pick up -> F1-R4  E=100  T=74
+21. Move (door/stairs) -> F1-R3  E=98  T=73
+22. Lift -> F2-R3  E=94  T=70
+23. Move (door/stairs) -> F2-R4  E=92  T=69
+24. Lift -> F4-R4  E=88  T=66
+25. Move (door/stairs) -> F4-R3  E=86  T=65
+26. Inspect -> F4-R3  E=85  T=64
+27. Move (door/stairs) -> F4-R4  E=83  T=63
+28. Lift -> F5-R4  E=79  T=60
+29. Pick up -> F5-R4  E=78  T=74
+30. Window -> F5-R3  E=75  T=72
+31. Pick up -> F5-R3  E=74  T=71
+32. Move (door/stairs) -> F5-R2  E=72  T=70
+33. Move (door/stairs) -> F5-R1  E=70  T=69
+34. Inspect -> F5-R1  E=69  T=68
+35. Open cabinet -> F5-R1  E=68  T=67
+36. Move (door/stairs) -> F4-R1  E=66  T=66
+37. Window -> F4-R2  E=63  T=64
+38. Pick up -> F4-R2  E=62  T=63
+39. Window -> F4-R1  E=59  T=61
+40. Use item -> F4-R1  E=58  T=60
+41. Move (door/stairs) -> F5-R1  E=56  T=59
+42. Move (door/stairs) -> F5-R2  E=54  T=58
+43. Move (door/stairs) -> F5-R3  E=52  T=57
+44. Window -> F5-R4  E=49  T=55
+45. Lift -> F2-R4  E=45  T=52
+46. Move (door/stairs) -> F2-R3  E=43  T=51
+47. Pick up -> F2-R3  E=57  T=50
+48. Lift -> F1-R2  E=53  T=47
+49. Lift -> F2-R2  E=49  T=44
+50. Move (door/stairs) -> F2-R1  E=47  T=43
+51. Move (door/stairs) -> F3-R1  E=45  T=42
+52. Move (door/stairs) -> F3-R2  E=43  T=41
+53. Window -> F3-R3  E=40  T=39
+54. Use item -> F3-R3  E=39  T=38
+55. Window -> F3-R2  E=36  T=36
+56. Move (door/stairs) -> F3-R1  E=34  T=35
+57. Move (door/stairs) -> F2-R1  E=32  T=34
+58. Move (door/stairs) -> F2-R2  E=30  T=33
+59. Lift -> F1-R3  E=26  T=30
+60. Lift -> F2-R3  E=22  T=27
+61. Move (door/stairs) -> F2-R4  E=20  T=26
+62. Lift -> F5-R4  E=16  T=23
+63. Window -> F5-R3  E=13  T=21
+64. Move (door/stairs) -> F5-R2  E=11  T=20
+65. Use item -> F5-R2  E=10  T=19
